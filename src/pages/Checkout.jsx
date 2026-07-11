@@ -19,5 +19,5 @@ function Checkout() {
     </div>
   );
 }
-
+//viva venezuela
 export default Checkout;
